@@ -1,0 +1,33 @@
+name: Daily update
+
+on:
+  schedule:
+    # UTC 00:17 = 北京时间 08:17，每天一次
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Update LAST_UPDATED.txt
+        run: |
+          printf '%s\n' "$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S %Z')" > LAST_UPDATED.txt
+
+      - name: Commit and push
+        run: |
+          git config user.name "shine55155"
+          git config user.email "shine55155@163.com"
+          git add LAST_UPDATED.txt
+          if git diff --cached --quiet; then
+            echo "no change"
+            exit 0
+          fi
+          git commit -m "chore: daily update $(TZ=Asia/Shanghai date '+%Y-%m-%d')"
+          git push
