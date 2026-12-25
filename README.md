@@ -10,6 +10,8 @@
 - [04 · Scene 与 Duck Detector](docs/04-scene-and-duck-detector.md)
 - [05 · ZRAM 启动参数](docs/05-zram-boot-params.md)
 - [06 · 开机持久化与日志排查](docs/06-persist-scripts.md)
+- [07 · Duck Detector 检测项处理速查](docs/07-duck-detector-checklist.md)
+- [08 · 常见问题（FAQ）](docs/08-faq.md)
 - [scripts/](scripts/) — 可直接抄的脚本模板
 
 ## 先看结论
