@@ -4,6 +4,8 @@
 
 ## 目录
 
+### 基础配置
+
 - [01 · BakaSU 内置「SUSFS管理器」要开着](docs/01-bakasu-susfs-manager.md)
 - [02 · SUSFS 路径隐藏：sus_path.txt 与 sus_path_loop.txt](docs/02-sus-path-config.md)
 - [03 · config.sh 参考配置](docs/03-config-sh.md)
@@ -12,6 +14,20 @@
 - [06 · 开机持久化与日志排查](docs/06-persist-scripts.md)
 - [07 · Duck Detector 检测项处理速查](docs/07-duck-detector-checklist.md)
 - [08 · 常见问题（FAQ）](docs/08-faq.md)
+- [09 · ksu_susfs 命令与日志速查](docs/09-ksu-susfs-command-cheatsheet.md)
+
+### 经验与教程
+
+- [10 · 用 Action-Build 云编译 GKI 内核（教程）](docs/10-action-build-kernel-build.md)
+- [11 · 红米 K50（rubens）DroidSpaces 容器内核构建笔记](docs/11-rubens-droidspaces-build.md)
+- [12 · ZRAM 调优实测记录](docs/12-zram-tuning-log.md)
+- [13 · BakaSU 管理器隐藏相关 FAQ](docs/13-bakasu-manager-hiding-faq.md)
+- [14 · Root 隐藏思路总览](docs/14-root-hiding-overview.md)
+- [15 · 重刷 / 换机后重建隐藏环境清单](docs/15-rebuild-checklist.md)
+- [16 · NoMount 与 susfs4ksu 共用时的取舍](docs/16-nomount-with-susfs.md)
+
+### 脚本
+
 - [scripts/](scripts/) — 可直接抄的脚本模板
 
 ## 先看结论
