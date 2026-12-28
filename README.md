@@ -26,6 +26,16 @@
 - [15 · 重刷 / 换机后重建隐藏环境清单](docs/15-rebuild-checklist.md)
 - [16 · NoMount 与 susfs4ksu 共用时的取舍](docs/16-nomount-with-susfs.md)
 
+### 酷安教程笔记
+
+- [17 · 酷安隐藏 Root 教程速览](docs/17-coolapk-hide-root-overview.md)
+- [18 · KNJ蛙「保姆级 Root 隐藏环境搭建」要点](docs/18-coolapk-knjw-hide-module.md)
+- [19 · 手动模块组合（临时 root / 免解 BL）](docs/19-coolapk-manual-module-combo.md)
+- [20 · HMA-OSS 配置要点](docs/20-coolapk-hma-oss-config.md)
+- [21 · 隐藏 Root 常见名词速查](docs/21-coolapk-glossary.md)
+- [22 · 临时/永久 root 隐藏经验](docs/22-coolapk-temp-perm-root-experience.md)
+- [23 · 避坑清单汇总](docs/23-coolapk-pitfalls.md)
+
 ### 脚本
 
 - [scripts/](scripts/) — 可直接抄的脚本模板
