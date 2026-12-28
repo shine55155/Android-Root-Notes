@@ -36,6 +36,16 @@
 - [22 · 临时/永久 root 隐藏经验](docs/22-coolapk-temp-perm-root-experience.md)
 - [23 · 避坑清单汇总](docs/23-coolapk-pitfalls.md)
 
+### 补充专题
+
+- [24 · SUSFS 挂载隐藏相关开关](docs/24-susfs-mount-hiding.md)
+- [25 · Zygisk Next 常用设置项](docs/25-zygisk-next-settings.md)
+- [26 · 零宽漏洞与 FuseHide / FuseFixer](docs/26-zero-width-fusehide.md)
+- [27 · TEE、keybox 与 Play Integrity 速览](docs/27-tee-keybox-play-integrity.md)
+- [28 · 模块刷入顺序与软重启模板](docs/28-flash-order-soft-reboot.md)
+- [29 · 检测工具与报告怎么读](docs/29-detection-tools-report.md)
+- [30 · 故障排查与救砖](docs/30-troubleshoot-recovery.md)
+
 ### 脚本
 
 - [scripts/](scripts/) — 可直接抄的脚本模板
